@@ -1,0 +1,4 @@
+Scalar budgets passed. Conditional exponents D4=1561100, box=1041100, gaps=6247000.
+n=4, edges=5, bins=3125, triples=1024, transports=512, failed controls as intended=516
+n=5, edges=6, bins=15625, triples=3125, transports=1250, failed controls as intended=1860
+Finite diagnostics passed. Analytic estimates and upstream inputs require review.

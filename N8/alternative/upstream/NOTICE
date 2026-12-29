@@ -1,0 +1,37 @@
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Licensing of this repository
+----------------------------
+- Source code of the site, the desk and the tools, and every Lean file in proofs/,
+  reductions/ and statements/: Apache License 2.0 (see LICENSE). Each Lean proof
+  remains credited to the GitHub account named in its header.
+- Problem texts and metadata in data/ and content/ that are taken from the OEIS,
+  MathOverflow or Mathematics Stack Exchange: Creative Commons Attribution-ShareAlike
+  4.0 International (CC BY-SA 4.0), the licence of those sources. Each problem keeps a
+  link to its source page.
+- Formal statements imported from google-deepmind/formal-conjectures: Apache License 2.0,
+  Copyright The Formal Conjectures Authors.
+- Problem descriptions from erdosproblems.com, the Open Problem Garden, arXiv papers and
+  other sources remain the property of their authors; this repository quotes them with a
+  link to the source.
+- Sponsor names and logos in public/sponsor-logos/ are trademarks of their owners and are
+  not covered by these licences.
+
+Earlier contributions
+---------------------
+Proofs and other files merged before 29 November 2026 were submitted without an explicit licence line. They are
+published here under the same terms as above; any author who disagrees can ask for their file to be removed by
+opening an issue.
+
+Additional attribution:
+- Unmodified vendor files vendor/huebner_lower_run.py (SHA-256
+  32b2ae6c5dc4bfc6c460d88424672c111aa1a9960be0e4329fa79ffa953716f5) and
+  vendor/huebner_upper_run.py (SHA-256
+  80bc981349ff125fa083520ad4f072423865306626a828d44b5263252f926d33) from
+  K. Huebner, huebner21/cubic-ising-bounds @ b41e97829710a148a419f426b584c33408dc6bd5
+  (Apache-2.0 for code / CC BY 4.0 for text and results).
+- Integer dyadic contraction kernel (dyadic.cpp) and exact-arithmetic verification pattern adapted from
+  Jacob Dambock, JD-AI-Research-Labs/physics-commons-pc90692 @ ef06e73c945804644b9a5d3270fb2bb102e00f88
+  (Physics Commons issue #5924, Apache-2.0 for code / CC BY 4.0 for text and results).
+- Prior accepted Physics Commons N8 submissions cited: #5924, #5089, and #4746.

@@ -1,0 +1,50 @@
+Path rows Counter({1: 980, 0: 150}) orbits 3220
+Single paths 3
+Ring rows 507
+Stripped reflections Counter({4: 194, 2: 20, 3: 14}) groups 17
+Disagreement rows Counter({1: 32, 0: 6})
+Recolored rows Counter({1: 44, 0: 11}) sizes Counter({1: 37, 2: 18})
+shell 397
+bridge 2
+two 79
+pinned 103
+complete 72
+many 440
+reflection rows [(0, 14), (1, 523), (4, 3)]
+graph 0 sites 560 rows 13
+graph 1 sites 560 rows 1
+graph 2 sites 560 rows 2
+graph 3 sites 560 rows 1
+graph 4 sites 560 rows 1
+graph 5 sites 525 rows 1
+graph 6 sites 560 rows 13
+graph 7 sites 560 rows 9
+graph 8 sites 560 rows 20
+graph 11 sites 560 rows 60
+graph 9 sites 560 rows 3
+graph 10 sites 882 rows 9
+graph 12 sites 560 rows 17
+graph 13 sites 1000 rows 115
+graph 16 sites 1000 rows 80
+graph 19 sites 1000 rows 104
+graph 20 sites 1000 rows 124
+graph 24 sites 1000 rows 28
+graph 26 sites 1000 rows 45
+graph 14 sites 1000 rows 93
+graph 17 sites 1000 rows 62
+graph 15 sites 1000 rows 156
+graph 18 sites 1000 rows 82
+graph 21 sites 1000 rows 52
+graph 22 sites 1000 rows 84
+graph 23 sites 1000 rows 91
+graph 25 sites 1000 rows 18
+P 1703502150000 M 11039829634 D 0 residual 19fa0c24eea2a1add7310213681be3e6d4b981b2bbbb2d6500170ed115ff04e9
+Removing all new shell rows negative orbits 1736 D 282157422702245092
+Removing all joined rows negative orbits 1680 D 227951452920581591
+Removing two-site rows negative orbits 1678 D 227735329543021484
+Removing pinned two-site rows negative orbits 1668 D 214411032696158910
+Removing five-bond and general two-site rows negative orbits 1624 D 173494615747256919
+Removing general two-site rows negative orbits 1610 D 165901136563656101
+Direct endpoint 0.2189100568781247
+reflection rows [(0, 14), (1, 523), (4, 3)]
+released True H 80836201128337/25000000 c 48123294899993/10000000 Kc lower 2189100915113876

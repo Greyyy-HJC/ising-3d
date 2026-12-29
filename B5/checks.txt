@@ -1,0 +1,5 @@
+PASS  diagonal layer pairs 10368 and both axial offsets
+PASS  compensated diagonal sum 165 tests, including negative odd layers
+PASS  23 exact smear laws, contact cancellation and record constants
+PASS  folded transform, 324 orbit moment patterns, unsigned-row control
+Finite algebra only. Infinite-volume and analytic arguments require review.

@@ -1,0 +1,4 @@
+FK deletion test on the free cube: 4096 bond states, 256 spin states, 9 exact derivatives
+Bridge identity on the ladder: 15 source pairs, 30 exact log derivatives, no multiplicity cutoff
+Side-8 torus: two three-step detours for each of the 6 ordered axis pairs
+Side-4 torus, path lengths 1 to 5: 6896 distinct guarded marks, 252 unguarded collisions

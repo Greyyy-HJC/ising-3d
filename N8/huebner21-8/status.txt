@@ -1,0 +1,35 @@
+7.4 built polynomial for high eta
+High eta lower bound 1308855 units 1e-10
+10.89 starting Bernstein conversion
+32.23 checking positivity
+44.73 subtree 167 18
+52.47 subtree 119 14
+59.11 subtree 140 17
+59.37 certified 426 boxes to depth 19
+Positive Bernstein boxes and maximum depth 426 19
+67.18 built polynomial for low eta
+Radial lower bound 134143433 units 1e-10, credit per axis loss > 134143/10000000
+Axis gain 438007658 units 1e-10
+Normalized radial moment exceeds 43800624173
+D range 4500032965 4500032966
+Small disk coefficient below 304513414 units 1e-10
+D_Y range 2240467023/250000000000000 4480934047/500000000000000
+78.19 radial integral checked
+Longitudinal moments, floors in units of 1e-14 235005602313 52799554 467098884212 105394716
+97.12 starting Bernstein conversion
+116.47 checking positivity
+145.15 subtree 376 20
+147.48 subtree 63 11
+153.97 subtree 57 11
+154.95 subtree 12 7
+161.15 subtree 183 15
+168.03 subtree 173 17
+168.09 certified 864 boxes to depth 24
+Positive Bernstein boxes and maximum depth 864 24
+displacement (2, 0) common 2 free per side 8 verified
+Additional spins and path sites 16 48
+displacement (1, 1) common 4 free per side 6 verified
+Additional spins and path sites 20 60
+Local masks 1628 after symmetry 14249
+Integer Gram factors 32
+Shell orbit count and minimum residual in units of 10^-12 3236 559063

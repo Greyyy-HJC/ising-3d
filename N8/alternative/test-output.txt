@@ -1,0 +1,7 @@
+enumeration agrees 1 2 4
+enumeration agrees 2 2 2
+enumeration agrees 3 2 2
+enumeration agrees 3 1 4
+120-site sweep agrees 1000000007 215893615
+120-site sweep agrees 1000000009 868957218
+120-site sweep agrees 998244353 13989491

@@ -1,0 +1,9 @@
+The following inference uses both upstream results, including the lower binary64 assumptions.
+annulus L > 379825.02817620
+Z ceiling < 8.078311083782
+reduction in H > 47017.87591948
+g > 0.2939562590072
+rational estimate > 0.2189100917004669431
+interval 0.2189100917004669 < beta_c < 0.22400772
+width 0.0050976282995331
+gain vs #398130 0.0000000001890793
