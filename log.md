@@ -31,3 +31,7 @@ The root verifier compares outputs against the checked-in logs. The two Hübner 
 ## B6-critical
 
 See the [critical anisotropy research record](B6-critical/log.md) for the separate pressure and information estimates.
+
+## P3-moments
+
+The [P3 follow-up](P3-moments/) treats high moments of spatial averages. The finite odd-visit estimate bounds products for separated marks. A cube induction controls concentrated mass. Applying the argument again to two independent components uses a spatial exponent of $47/16$, just below 3. A sequential separation estimate improves the dependence on the moment order. The finite tests include odd visits of orders 3, 5 and 7, transport checks, geometric samples and scalar budgets. The slow-growth implication, spatial estimates and magnetic stability result attributed to Huang remain inputs. This is an extension of [#13267](https://github.com/OpenRSI-Foundation/physics-commons/issues/13267).

@@ -1,0 +1,6 @@
+Contraction and budgets passed. n=1001, transport power=1002001/1000000.
+Conditional exponents D4=697000, box=465000, gaps=2790100.
+Geometric samples=4096, dense=651, dispersed=3445
+vertices=4, edges=5, bins=3125, odd switches=3136, strict=1984, transports=1024
+vertices=5, edges=6, bins=15625, odd switches=12275, strict=9380, transports=2500
+Finite diagnostics passed. Analytic estimates and upstream inputs require review.

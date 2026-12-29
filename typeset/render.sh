@@ -5,7 +5,7 @@ root="$(cd "$(dirname "$0")/.." && pwd)"
 work="$(mktemp -d "$root/.typeset.XXXXXXXX")"
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
-for name in B5 B6 P3 N8; do
+for name in B5 B6 P3 P3-moments N8; do
     pandoc --from=markdown+tex_math_dollars-raw_tex --to=latex -V block="$name" \
         --template="$root/typeset/paper.tex" -o "$name.tex" "$root/$name/proof.md"
     for pass in 1 2; do

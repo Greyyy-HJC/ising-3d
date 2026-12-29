@@ -11,6 +11,7 @@ args = parser.parse_args()
 runs = [('B5', 'verify.py', 'checks.txt'),
         ('B6', 'check.py', 'check-output.txt'),
         ('B6-critical', 'verify.py', 'checks.txt'),
+        ('P3-moments', 'check.py', 'checks.txt'),
         ('P3', 'check.py', 'checks.txt')]
 if args.n8:
     runs += [('N8/shell', 'ratio.py', 'ratio-output.txt'),
