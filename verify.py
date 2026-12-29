@@ -13,7 +13,8 @@ runs = [('B5', 'verify.py', 'checks.txt'),
         ('B6-critical', 'verify.py', 'checks.txt'),
         ('P3', 'check.py', 'checks.txt')]
 if args.n8:
-    runs += [('N8', 'check.py', 'expected.txt'),
+    runs += [('N8/shell', 'ratio.py', 'ratio-output.txt'),
+             ('N8', 'check.py', 'expected.txt'),
              ('N8', 'crosscheck_shell.py', 'crosscheck_shell.txt'),
              ('N8/alternative', 'check.py', 'expected.txt'),
              ('N8/alternative', 'test_transfer.py', 'test-output.txt')]

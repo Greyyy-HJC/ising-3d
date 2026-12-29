@@ -1,0 +1,8 @@
+matched stored masses 0 6456
+second order overlaps 0 6456
+matched stored masses 1 6456
+second order overlaps 1 6456
+L5 > 1500780.08179891
+Z6 < 5.37969810451149
+correction > 278971.05983332
+conditional lower endpoint > 0.2189100926426981

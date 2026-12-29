@@ -25,9 +25,12 @@ def even_rows():
         for x in t.body
         if isinstance(x, ast.Assign) and getattr(x.targets[0], "id", None) == "WITNESS"
     )
-    assert json.loads(
+    witness = json.loads(
         lzma.decompress(base64.b85decode("".join(ast.literal_eval(node.value).split())))
-    )[:2] == [P, M]
+    )
+    assert witness[:2] == [P, M]
+    assert len(witness[4]) == 27
+    assert all(U < graph[6] == 1703498350000 < P for graph in witness[4])
     nodes = [
         x
         for x in t.body

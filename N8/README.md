@@ -1,21 +1,33 @@
-# A lower-bound refinement for the 3D Ising critical coupling
+# A joint shell comparison for the simple-cubic Ising critical point
 
-[Manuscript](proof.md) · [PDF](proof.pdf)
+[Proof](proof.md) · [PDF](proof.pdf) · [Finite mass calculation](shell/layers-five.md) · [Ratio check](shell/ratio.py) · [27-graph replay](dyadic/replay.py)
 
-Two calculations use different inputs. They should not be counted as independent solutions.
+For [PC-90692, block N8](https://openrsi.foundation/openrsi-physics/ising-3d/N8/), the proposed interval is
+$0.2189100927886391 < \beta_c < 0.22400772$.
+The lower endpoint gains $1.2772515\times 10^{-9}$ over [K. Hübner #398130](https://github.com/lefttosolve2/open-math-agents/pull/398130). The new comparison takes the difference of numerator and proposed ratio times denominator *before* applying Griffiths monotonicity to each spin product. The C++ contraction and integer Walsh sums replace the binary64 matrix-product premise in that lower verifier. The upper bound belongs to [Hübner #398135](https://github.com/lefttosolve2/open-math-agents/pull/398135). The analytic arguments of both proposals remain inputs.
 
-* **Main result.** The positive shell correction plus a $21\times12$-site cylinder calculation improves the lower side of [Hübner's 28 December proposal](https://github.com/lefttosolve2/open-math-agents/pull/398130) by $1.890793\times10^{-10}$. This gives $\beta_c>0.2189100917004669$, subject to the upstream proof and the binary64 conditions of its Appendix D. The upper side $0.22400772$ belongs entirely to [Hübner's other proposal](https://github.com/lefttosolve2/open-math-agents/pull/398135). The two external proposals were open at the time of the check.
-* **Alternative.** A smaller [exact-arithmetic refinement](alternative/README.md) of [Physics Commons #10616](https://github.com/OpenRSI-Foundation/physics-commons/issues/10616) gives $\beta_c>0.2189015682422764$ using a 120-site box, retaining the original upper bound $0.224147034$. It avoids the newer binary64-dependent lower certificate. This reference calculation predates our comparison with the two external proposals. Hübner #398130 also uses direct-bond growth in the integral. We claim no priority for that step.
+## Reproduction
 
-## Run the incremental verification
-
-Python 3.12, NumPy 2.0 or higher and g++ with C++17 and unsigned 128-bit support were used. Assertions must be enabled. The checked-in output files are for comparison.
+Run from this directory using Python 3.12, NumPy 2 and g++ with C++17 and unsigned 128-bit support. Use assertions. The wrapper at the repository root shows an isolated environment example. The quick check below only verifies the new inference from the stored masses. The second command computes every stored mass again, compares all entries, and tests a separate elimination order. The third replays the lower certificate using integer dyadics, including all 27 signed graphs. The fourth replays the upstream upper certificate. Its diagnostic timing lines vary by machine.
 
 ~~~sh
-python3 -I -B check.py | diff -u expected.txt -
-python3 -I -B crosscheck_shell.py | diff -u crosscheck_shell.txt -
-python3 -I -B alternative/check.py | diff -u alternative/expected.txt -
-python3 -B alternative/test_transfer.py | diff -u alternative/test-output.txt -
+set -eo pipefail
+python3 -I -B shell/ratio.py | diff -u shell/ratio-output.txt -
+python3 -I -B shell/check_stars.py --workers 4 --alternate | diff -u shell/check-output.txt -
+N8_WORKERS=4 python3 -I -B dyadic/replay.py 2>&1 | diff -u dyadic/output.txt -
+python3 -I -B huebner21-8/run.py | diff -u huebner21-8/replay.txt -
 ~~~
 
-The first command rebuilds the cylinder program in a temporary directory and checks every output mass. The second compares both shell fractions by a different modular enumeration. For full upstream replays run the separate procedures in [the manuscript](proof.md#reproduction-and-attribution) and [the alternative](alternative/README.md#reproduction). The upstream results and verification logs are included. All new calculations were developed with OpenAI Codex. This is a proposed refinement for mathematical review.
+An optional independent calculation using python-flint and unrestricted integer tensors checks six masses, including both boundary laws.
+
+~~~sh
+python3 -I -B shell/exact_samples.py | diff -u shell/exact-output.txt -
+~~~
+
+The original Hübner files and their unmodified replay logs are in [huebner21-7](huebner21-7/) and [huebner21-8](huebner21-8/). The original lower program uses binary64 and is available for comparison. The new replay uses the same witness and changes the contraction and rounding procedure. The resulting residual digest can differ. The acceptance condition is zero deficit. See [the adapter notes](dyadic/README.md).
+
+## Earlier calculations
+
+The [252-site cylinder calculation](cylinder.md) and its [PDF](cylinder.pdf) give a weaker bound with the original lower verifier. Run `check.py` and `crosscheck_shell.py` for that version. The [alternative calculation](alternative/) uses only the older [#10616](https://github.com/OpenRSI-Foundation/physics-commons/issues/10616) inputs and gives $0.2189015682422764 < \beta_c < 0.224147034$. These are comparisons for the same submission.
+
+Developed with OpenAI Codex. This is a proposed partial result subject to mathematical review.

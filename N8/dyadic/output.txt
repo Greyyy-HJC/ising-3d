@@ -1,0 +1,51 @@
+Path rows Counter({1: 980, 0: 150}) orbits 3220
+Single paths 3
+Ring rows 507
+Stripped reflections Counter({4: 194, 2: 20, 3: 14}) groups 17
+Disagreement rows Counter({1: 32, 0: 6})
+Recolored rows Counter({1: 44, 0: 11}) sizes Counter({1: 37, 2: 18})
+shell 397
+bridge 2
+two 79
+pinned 103
+complete 72
+many 440
+reflection rows [(0, 14), (1, 523), (4, 3)]
+dyadic graph 0 sites 560 rows 13
+dyadic graph 1 sites 560 rows 1
+dyadic graph 2 sites 560 rows 2
+dyadic graph 3 sites 560 rows 1
+dyadic graph 4 sites 560 rows 1
+dyadic graph 5 sites 525 rows 1
+dyadic graph 6 sites 560 rows 13
+dyadic graph 7 sites 560 rows 9
+dyadic graph 8 sites 560 rows 20
+dyadic graph 9 sites 560 rows 3
+dyadic graph 10 sites 882 rows 9
+dyadic graph 11 sites 560 rows 60
+dyadic graph 12 sites 560 rows 17
+dyadic graph 13 sites 1000 rows 115
+dyadic graph 14 sites 1000 rows 93
+dyadic graph 15 sites 1000 rows 156
+dyadic graph 16 sites 1000 rows 80
+dyadic graph 17 sites 1000 rows 62
+dyadic graph 18 sites 1000 rows 82
+dyadic graph 19 sites 1000 rows 104
+dyadic graph 20 sites 1000 rows 124
+dyadic graph 21 sites 1000 rows 52
+dyadic graph 22 sites 1000 rows 84
+dyadic graph 23 sites 1000 rows 91
+dyadic graph 24 sites 1000 rows 28
+dyadic graph 25 sites 1000 rows 18
+dyadic graph 26 sites 1000 rows 45
+P 1703502150000 M 11039829634 D 0 residual b9ec61c6f5048f41c7c5060beccf921264853762d09e27afc08f65aa428e7c6f
+Removing all new shell rows negative orbits 1736 D 282157422702244578
+Removing all joined rows negative orbits 1680 D 227951452920581182
+Removing two-site rows negative orbits 1678 D 227735329543020988
+Removing pinned two-site rows negative orbits 1668 D 214411032696158363
+Removing five-bond and general two-site rows negative orbits 1624 D 173494615747256612
+Removing general two-site rows negative orbits 1610 D 165901136563655816
+Direct endpoint 0.2189100568781247
+reflection rows [(0, 14), (1, 523), (4, 3)]
+released True H 80836201128337/25000000 c 48123294899993/10000000 Kc lower 2189100915113876
+{"interval": ["0.2189100915113876", "0.2528"]}
