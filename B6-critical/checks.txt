@@ -1,0 +1,5 @@
+PASS  24200 diagonal layer pairs and record budget
+PASS  16 rational torus tests, all 256 states, scores and pressure normalization
+PASS  independent spins, exact nonzero surface deficit for 7 cubes
+PASS  25 pyramid budgets and 8788 window displacements
+Finite checks only. The general inequalities require mathematical review.

@@ -25,3 +25,7 @@ First reproduced [#10616](https://github.com/OpenRSI-Foundation/physics-commons/
 ## Reproduction files
 
 The root verifier compares outputs against the checked-in logs. The two Hübner scripts have separate replay logs. The earlier exact/interval branch has an independent replay log which was compared byte for byte with the original. The proof PDFs were generated from the adjacent Markdown manuscripts and inspected for layout. Numerical tests and internal review do not replace external mathematical review.
+
+## B6-critical
+
+See the [critical anisotropy research record](B6-critical/log.md) for the separate pressure and information estimates.
