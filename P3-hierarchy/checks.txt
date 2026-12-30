@@ -1,0 +1,5 @@
+Derivatives, budgets and midpoint identities passed through n=40.
+Four-site models=729, distinct profiles=66, coupled=728.
+Coefficient tests through order 26, real-field points per coupled model=3.
+Negative control: replacing Q1^n by Q1^(n+1) fails in 728 models.
+Exact finite diagnostics passed. They do not replace the analytic proof.

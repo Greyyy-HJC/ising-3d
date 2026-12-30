@@ -1,0 +1,10 @@
+(3, 2, 2), 2 blocks, 4096 states, 16 guard assignments
+  full=0.2754656944 guard=0.1230792675 conditional=0.1523864269 residual=0.0287523927
+(6, 2, 1), 2 blocks, 4096 states, 64 guard assignments
+  full=1.0780607997 guard=0.4511276835 conditional=0.6269331163 residual=0.1250544388
+(5, 2, 1), 3 blocks, 1024 states, 16 guard assignments
+  full=0.2466065675 guard=0.1207293759 conditional=0.1258771916 residual=0.0246278355
+Identical conditional kernels under remote guard changes: 396.
+Exact KL chain, conditional tilt, half-bond and product identities passed.
+Conditional centering and variance additivity passed for every guard assignment.
+All three reversed-sign controls were rejected. Finite checks only.

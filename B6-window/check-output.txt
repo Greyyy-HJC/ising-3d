@@ -1,0 +1,14 @@
+Rational enumeration passed for 256 states, inhomogeneous coupling,
+tower, exterior cancellation, and two separated conditional kernels.
+Inhomogeneous second variation = 218188218368000000000000/24691687850343462522241
+t         |log mgf - t^2 Var/2|     gradient error norm
+0.02          3.008861347509e-06      1.036225094858e-03
+0.01          3.995032918569e-07      2.630224599900e-04
+0.005         5.142480980639e-08      6.625943033283e-05
+0.0025        6.521780127466e-09      1.662834379202e-05
+Projected Fisher information = 24765343291072839680000000000000000/5137916974792700623066662305520961
+t=0.02     squared root-density contrast / t^2 = 4.8477787348
+t=0.01     squared root-density contrast / t^2 = 4.8270299518
+t=0.005    squared root-density contrast / t^2 = 4.8218426620
+t=0.0025   squared root-density contrast / t^2 = 4.8205458372
+All finite checks and 5,000 rational exponent budgets passed.
