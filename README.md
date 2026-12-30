@@ -18,6 +18,8 @@ The N8 lower calculation depends on [K. Hübner's lower certificate](https://git
 
 ## Review threads
 
+[B6 · Critical response and all fixed even orders #15447](https://github.com/OpenRSI-Foundation/physics-commons/issues/15447)
+
 [B6 · Critical window #14757](https://github.com/OpenRSI-Foundation/physics-commons/issues/14757) · [P3 · All magnetic orders #14758](https://github.com/OpenRSI-Foundation/physics-commons/issues/14758)
 
 [B5 #13265](https://github.com/OpenRSI-Foundation/physics-commons/issues/13265) · [P3 #13267](https://github.com/OpenRSI-Foundation/physics-commons/issues/13267) · [B6 #13268](https://github.com/OpenRSI-Foundation/physics-commons/issues/13268) · [B6 critical #13269](https://github.com/OpenRSI-Foundation/physics-commons/issues/13269) · [N8 #13270](https://github.com/OpenRSI-Foundation/physics-commons/issues/13270)
