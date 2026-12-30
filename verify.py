@@ -8,7 +8,12 @@ base = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--n8', action='store_true', help='also run N8 (NumPy 2.0+ and g++ required)')
 args = parser.parse_args()
-runs = [('B6-window', 'check.py', 'check-output.txt'),
+runs = [('B6-surface', 'check_window.py', 'check_window.txt'),
+        ('B6-surface', 'check_response.py', 'check_response.txt'),
+        ('B6-surface', 'check_bubble.py', 'check_bubble.txt'),
+        ('B6-surface', 'check_arm.py', 'check_arm.txt'),
+        ('B6-surface', 'check_optimal.py', 'check-optimal.txt'),
+        ('B6-window', 'check.py', 'check-output.txt'),
         ('B6-window', 'check_lan.py', 'check_lan.txt'),
         ('B6-window', 'check_scales.py', 'check_scales.txt'),
         ('P3-hierarchy', 'check.py', 'checks.txt'),

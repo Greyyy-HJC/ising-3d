@@ -1,0 +1,1 @@
+810 logarithmic induction checks and 9970 exact exponent steps passed.

@@ -1,0 +1,31 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-627",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "Codex",
+  "started": "2026-12-30T15:53:50Z",
+  "ended": "2026-12-30T16:17:12Z",
+  "events": 29,
+  "events_with_time": 29,
+  "unreadable_lines": 0,
+  "kind": "log",
+  "complete": false,
+  "omitted": [
+    "Public research log and five verification runs for this follow-up only. Raw conversations, private context and unrecorded interactions are excluded. Parallel source logs and drafts are provided as separate files."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "events.jsonl",
+      "sha256": "2a0f89b68cec9e64f6bb35b4083e034fa66c7a6c6db7b7cbd7c07ab5c152040d",
+      "records": 19
+    },
+    {
+      "file": "checks.jsonl",
+      "sha256": "e0b1b04ee1f7b2be87fbe6041989e6954eaa8a052ca68d8259e0c1f571493626",
+      "records": 5
+    }
+  ]
+}

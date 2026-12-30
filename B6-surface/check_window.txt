@@ -1,0 +1,4 @@
+Free path: 2048 spin assignments, four exact nonzero bridge projections and towers.
+Both scales: exact deletion, 12 derivative tests with wrong-sign controls, moving sets.
+Half variance = 38467072925226014/28850601441336675 + 131887740962/9616867147112225 = 4/3
+All 64 six-neighbor patterns: star odds and exact squared affinity passed.

@@ -1,0 +1,3 @@
+Cube: 256 masks, 6561 atoms, reversal and axis exchange checked.
+Fisher information for one edge and the whole cube: 2048/2925 4096/675
+Strict-power induction: 232 exact steps for 16 starting pairs.

@@ -1,0 +1,8 @@
+Spin and current sums agree for all 64 boundaries.
+(7)-(9) pass for all 1,296 ordered quadruples, including repeated marks.
+(14) passes for 36 marked pairs with a nonconstant test field.
+(15) passes for 882 edge derivatives with all unordered mark lists.
+(3) passes for 512 test/set pairs (295 strict upper bounds) and all bipartitions.
+(10) passes for every deleted set and surviving starting vertex.
+(12) passes for a nonuniform source distribution and all six starting vertices.
+(16) passes both half-space comparisons for each of two reflected pairs.

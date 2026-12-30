@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
-# Build the two manuscripts from their Markdown components.
+# Build the follow-up manuscripts from their Markdown components.
 set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 work="$(mktemp -d "$root/.typeset.XXXXXXXX")"
 trap 'rm -rf -- "$work"' EXIT
 cd "$work"
 sed 's/29 DEC 2026/30 DEC 2026/' "$root/typeset/paper.tex" > paper.tex
-for block in "${@:-B6-window P3-hierarchy}"; do
+for block in "${@:-B6-surface B6-window P3-hierarchy}"; do
     for name in $block; do
         case "$name" in
+            B6-surface) sections=(overview interpolation entropy detection likelihood endpoint response pairs multiples bubble arm strict initial optimal diagonal improved) ;;
             B6-window) sections=(overview proof consequences experiment spin pointwise exterior mixing) ;;
             P3-hierarchy) sections=(proof) ;;
             *) echo "Unknown manuscript $name" >&2; exit 2 ;;

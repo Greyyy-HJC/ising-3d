@@ -4,6 +4,7 @@ Contributions to the [Physics Commons 3D Ising project](https://openrsi.foundati
 
 | Block | Contribution | Materials |
 | --- | --- | --- |
+| [B6 · local response](https://openrsi.foundation/openrsi-physics/ising-3d/B6/) | Uniform relative error at every fixed even order up to inverse length, differentiation of every fixed free marginal at the critical point, and exact detection criteria for layers. | [Guide](B6-surface/) · [PDF](B6-surface/proof.pdf) · [Derivative](B6-surface/response.md) · [All orders](B6-surface/multiples.md) |
 | [B6 · critical window](https://openrsi.foundation/openrsi-physics/ising-3d/B6/) | Under the stated critical scale inputs, a traceless coupling perturbation becomes statistically detectable while all window pair ratios tend to one. Includes a likelihood expansion and actual pressure curvature at criticality. | [Guide](B6-window/) · [PDF](B6-window/proof.pdf) · [Pointwise result](B6-window/pointwise.md) |
 | [P3 · all orders](https://openrsi.foundation/openrsi-physics/ising-3d/P3/) | Sharp two-sided bounds for the full hierarchy of magnetic responses, a joint bound for the sixth-order ratio and Lee–Yang edge, and a real-field comparison. | [Guide](P3-hierarchy/) · [PDF](P3-hierarchy/proof.pdf) · [Proof](P3-hierarchy/proof.md) |
 | [B5 · PC-90691](https://openrsi.foundation/openrsi-physics/ising-3d/B5/) | Endpoint $R^{-5}$ decay for a class of reflection-positive kernels, including normalized growing block probes at criticality. | [Proof](B5/proof.md) · [PDF](B5/proof.pdf) · [Checks](B5/) |
@@ -31,6 +32,6 @@ uv run --no-project --python 3.12 --with numpy==2.6.0 python -I -B verify.py --n
 sha256sum -c SHA256SUMS
 ~~~
 
-See [N8](N8/) for separate full upstream replays and the [research record](log.md) for the scope of the checks. The finite tests do not certify the analytic proofs. To rebuild the PDFs, use Pandoc and pdfLaTeX with `bash typeset/followups.sh` for B6-window and P3-hierarchy, and `bash typeset/render.sh` for the original set. Rebuilt PDFs can have different timestamps.
+See [N8](N8/) for separate full upstream replays and the [research record](log.md) for the scope of the checks. The finite tests do not certify the analytic proofs. To rebuild the PDFs, use Pandoc and pdfLaTeX with `bash typeset/followups.sh` for B6-surface, B6-window and P3-hierarchy, and `bash typeset/render.sh` for the original set. Rebuilt PDFs can have different timestamps.
 
 Original text and data are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), original code under [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0). The vendored materials in N8 retain their respective licenses, credits and notices.
